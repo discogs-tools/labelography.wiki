@@ -54,7 +54,7 @@ Black/silver wide band label, no deep groove, rim text at 10 o'clock starts with
 
 [Release](https://www.discogs.com/release/5823615)
 
-[Example Image](https://www.discogs.com/release/5823615#images/13083580)
+![ED3](https://img.discogs.com/HH5rP7Cy0nadKy2EgPdhqjw-n1Y=/fit-in/600x601/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5823615-1403689120-2222.jpeg.jpg)
 
 
 #### **ED9**

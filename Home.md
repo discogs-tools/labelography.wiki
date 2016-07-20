@@ -31,8 +31,7 @@ Black/silver wide band label, deep groove near the outer edge of the label, rim 
 **Note:** This label can only be found on a few SXL releases.
 
 [Release](https://www.discogs.com/release/4750642)
-
-[Example Image](https://www.discogs.com/release/4750642#images/9580756)
+![ED8](https://img.discogs.com/EzbWpQ3iCzrpXlZN_vd7Fs8LZuc=/fit-in/600x588/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-4750642-1374335739-7349.jpeg.jpg)
 
  
 #### **ED2**

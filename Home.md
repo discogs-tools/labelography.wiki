@@ -19,8 +19,7 @@ Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "O
 
 [Release](https://www.discogs.com/release/1035017)
 
-![](https://www.discogs.com/release/1035017#images/9519973)
-[Example Image](https://www.discogs.com/release/1035017#images/9519973)
+![ED1](https://img.discogs.com/WndY6Yt5zy5AebIWFEGOh6ARfic=/fit-in/600x593/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-1035017-1373471047-5074.jpeg.jpg)
 
 
 #### **ED8**

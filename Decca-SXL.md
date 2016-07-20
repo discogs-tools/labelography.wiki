@@ -3,7 +3,8 @@
 ### ED1
 * Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "Original recording by"  
 * Approximately 1958 - 1965  
-* Although this label design was gradually phased out from 1966 on there are still releases from 1968 that carry this label.  
+* Although this label design was gradually phased out from 1966 on there are still releases from 1968 that carry this label.
+
 [Example Release](https://www.discogs.com/release/1035017)  
 ![ED1](https://img.discogs.com/WndY6Yt5zy5AebIWFEGOh6ARfic=/fit-in/600x593/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-1035017-1373471047-5074.jpeg.jpg)
 
@@ -12,7 +13,8 @@
 ### ED8
 * Black/silver wide band label, deep groove near the outer edge of the label, rim text at 10 o'clock starts with "Original recording by"  
 * Approximate 1958 - 1959  
-* This label can only be found on a few SXL releases.  
+* This label can only be found on a few SXL releases.
+
 [Release](https://www.discogs.com/release/4750642)  
 ![ED8](https://img.discogs.com/EzbWpQ3iCzrpXlZN_vd7Fs8LZuc=/fit-in/600x588/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-4750642-1374335739-7349.jpeg.jpg)
 

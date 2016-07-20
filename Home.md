@@ -79,7 +79,7 @@ Black/glossy silver narrow band label
 
 [Release](https://www.discogs.com/release/3798912)
 
-[Example Image](https://www.discogs.com/release/3798912#images/9940515)
+![ED4](https://img.discogs.com/RU4gGQ85DXXbQdbtepnsJ3JSpBw=/fit-in/600x602/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-3798912-1379086821-8294.jpeg.jpg)
 
 
 #### **ED6**
@@ -92,7 +92,7 @@ Black/glossy silver label, no ffss banner
 
 [Release](https://www.discogs.com/release/4819353)
 
-[Example Image](https://www.discogs.com/release/4819353#images/23968010)
+![ED6](https://img.discogs.com/Yhq6tPiOHzOOohMjzX4HzKlBSfE=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-4819353-1468950297-4223.jpeg.jpg)
 
 
 #### **ED5**
@@ -105,8 +105,7 @@ Black/matte silver narrow band label
 
 [Release](https://www.discogs.com/release/3416086)
 
-[Example Image](https://www.discogs.com/release/3416086#images/9480759)
-
+![ED5](https://img.discogs.com/ObUzzio32QklDri_3E8Tc7DihH0=/fit-in/600x590/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-3416086-1372950214-7056.jpeg.jpg)
 
 
 ### England White labels

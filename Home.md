@@ -43,7 +43,7 @@ Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "M
 
 [Release](https://www.discogs.com/release/5373280)
 
-![ED2](https://img.discogs.com/AzSwwtUfIOO2lO1lxA0Z_K6junE=/fit-in/300x300/filters:strip_icc():format(jpeg):mode_rgb():quality(40)/discogs-images/R-5373280-1391784723-6795.jpeg.jpg)
+![ED2](https://img.discogs.com/bicQCrtPVhH-BoDKOSfc-7moBkA=/fit-in/600x595/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5373280-1391784723-6795.jpeg.jpg)
 
 
 #### **ED3**

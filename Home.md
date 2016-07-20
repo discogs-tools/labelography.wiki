@@ -121,12 +121,9 @@ White/black narrow band label
 
 [Release](https://www.discogs.com/release/5222185)
 
-[Example Image](https://www.discogs.com/release/5222185#images/17421885)
-
-  
+![EW1](https://img.discogs.com/KamiCiaUpc2tyrBAF6GlRehsFjY=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5222185-1424102498-8755.jpeg.jpg)
 
 ### England Red labels
-  
   
 #### **ER1**
 **Description:** 
@@ -161,7 +158,7 @@ Black/silver narrow band label, "Made in Holland" at bottom
 
 [Release](https://www.discogs.com/release/8085193)
 
-[Example Image](https://www.discogs.com/release/8085193#images/21767427)
+![HD1](https://img.discogs.com/517zb8ykjBqXxpAd-Aszm1K2yFI=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-8085193-1454851905-7667.jpeg.jpg)
 
 ## Decca SET releseas (stereo 12")
 
@@ -170,6 +167,4 @@ Black/silver narrow band label, "Made in Holland" at bottom
 #### **EP1**
 [Release](https://www.discogs.com/release/5242089)
 
-[Example Image](https://www.discogs.com/release/5242089#images/16795506)
-
-
+![EP1](https://img.discogs.com/giSSotG7b0OmxDYABZICbcbbutg=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5242089-1421595447-5238.jpeg.jpg)

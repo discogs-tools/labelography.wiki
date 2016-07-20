@@ -1,18 +1,22 @@
 # Decca SXL releases (stereo, 12")
 ## England Dark (black) labels
 ### ED1
-**Description:** Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "Original recording by"  
-**Approximate date range:** 1958 - 1965  
-**Note:** Although this label design was gradually phased out from 1966 on there are still releases from 1968 that carry this label.  
+* Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "Original recording by"  
+* Approximately 1958 - 1965  
+* Although this label design was gradually phased out from 1966 on there are still releases from 1968 that carry this label.  
 [Example Release](https://www.discogs.com/release/1035017)  
 ![ED1](https://img.discogs.com/WndY6Yt5zy5AebIWFEGOh6ARfic=/fit-in/600x593/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-1035017-1373471047-5074.jpeg.jpg)
 
+***
+
 ### ED8
-**Description:** Black/silver wide band label, deep groove near the outer edge of the label, rim text at 10 o'clock starts with "Original recording by"  
-**Approximate date range:** 1958 - 1959  
-**Note:** This label can only be found on a few SXL releases.  
+* Black/silver wide band label, deep groove near the outer edge of the label, rim text at 10 o'clock starts with "Original recording by"  
+* Approximate 1958 - 1959  
+* This label can only be found on a few SXL releases.  
 [Release](https://www.discogs.com/release/4750642)  
 ![ED8](https://img.discogs.com/EzbWpQ3iCzrpXlZN_vd7Fs8LZuc=/fit-in/600x588/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-4750642-1374335739-7349.jpeg.jpg)
+
+***
 
 ### ED2
 **Description:** Black/silver wide band label, deep groove, rim text at 10 o'clock starts with "Made in England by"  
@@ -20,11 +24,15 @@
 [Release](https://www.discogs.com/release/5373280)  
 ![ED2](https://img.discogs.com/bicQCrtPVhH-BoDKOSfc-7moBkA=/fit-in/600x595/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5373280-1391784723-6795.jpeg.jpg)
 
+***
+
 ### ED3
 **Description:** Black/silver wide band label, no deep groove, rim text at 10 o'clock starts with "Made in England by"  
 **Approximate date range:** 1968 - 1970  
 [Release](https://www.discogs.com/release/5823615)  
 ![ED3](https://img.discogs.com/HH5rP7Cy0nadKy2EgPdhqjw-n1Y=/fit-in/600x601/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5823615-1403689120-2222.jpeg.jpg)
+
+***
 
 ### ED9
 **Description:** Black/silver wide band label, no deep groove, rim text at 10 o'clock starts with "Original recording by"  
@@ -33,6 +41,8 @@
 [Release](https://www.discogs.com/release/5120597)  
 ![ED9](https://img.discogs.com/ivBpP2Mh-R7gMRy-rMCht0ovZUE=/fit-in/600x611/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-5120597-1385053121-4560.jpeg.jpg)
 
+***
+
 ### ED4
 **Description:** Black/glossy silver narrow band label  
 **Approximate date range:** 1970 - 1979  
@@ -40,12 +50,16 @@
 [Release](https://www.discogs.com/release/3798912)  
 ![ED4](https://img.discogs.com/RU4gGQ85DXXbQdbtepnsJ3JSpBw=/fit-in/600x602/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-3798912-1379086821-8294.jpeg.jpg)
 
+***
+
 ### ED6
 **Description:** Black/glossy silver label, no ffss banner  
 **Approximate date range:** 1974 only (?)  
 **Note:** This label appears on very few SXL releases only.  
 [Release](https://www.discogs.com/release/4819353)  
 ![ED6](https://img.discogs.com/Yhq6tPiOHzOOohMjzX4HzKlBSfE=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-4819353-1468950297-4223.jpeg.jpg)
+
+***
 
 ### ED5
 **Description:** Black/matte silver narrow band label  
